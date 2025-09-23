@@ -7,17 +7,18 @@ This is a Python library for working with graphs, including an implementation of
 ## Repository Structure
 
 src/
-    ├–– data/
-    │   ├── example1.txt
-    │   ├── example2.txt
-    │   └── example3.txt
-    ├── graphs_Sergio_343/
-    │   ├── init.py
-    │   ├── heapq.py
-    │   └── sp.py
-    |–– pyproject.toml
-    ├── test.py
+|__ data/
+   |__ example1.txt
+   |__ example2.txt
+   |__ example3.txt                        
+|__ graphs_Sergio_343/
+   |__ init.py
+   |__ heapq.py
+   |__ sp.py
+|__ pyproject.toml
+|__ test.py
 README.md
+
 - graphs_Sergio_343 — the package containing Python modules.  
 - sp.py — contains Dijkstra's algorithm.  
 - heapq.py — supporting data structures.  
